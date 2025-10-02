@@ -1,0 +1,138 @@
+/* General Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  transition: backgrounds 0.4s, color 0.4s;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body.light {
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  color: #000;
+}
+
+body.dark {
+  background: #121212;
+  color: #f1f1f1;
+}
+
+/* Stopwatch Container */
+.container {
+  text-align: center;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  max-width: 400px;
+  width: 90%;
+}
+
+body.dark .contanier{
+  background: #1e1e1e;
+  box-shadow: 0 10px 25px rgba(255, 255, 255, 0.1);
+}
+
+/* Timer Display */
+#display {
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 1rem 0 2rem;
+  font-family: "Courier New", monospace;
+  background: #000;
+  color: #0f0;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+button {
+  padding: 0.8rem 1.2rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  flex: 1 1 auto;
+  min-width: 100px;
+}
+
+#start {
+  background: #4caf50;
+  color: white;
+}
+
+#stop {
+  background: #f44336;
+  color: white;
+}
+
+#reset {
+  background: #2196f3;
+  color: white;
+}
+
+#lap {
+  background: #ff9800;
+  color: white;
+}
+
+#theme {
+  background: #9c27b0;
+  color: white;
+}
+
+/* Hover Effects */
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* Lap list */
+#laps {
+  margin-top: 1.5rem;
+  text-align: left;
+  max-height: 200px;
+  overflow-y: auto;
+  padding-left: 0;
+  list-style: none;
+}
+
+#laps li {
+  padding: 0.4rem;
+  border-bottom: 1px solid #ccc;
+  font-family: "Courier New", monospace;
+}
+
+body.dark #laps li {
+  border-bottom: 1px solid #444;
+}
+
+/* Responsiveness */
+@media (max-widt: 500px) {
+  #display {
+    font-size: 2rem;
+    padding: 0.8rem 1rem;
+  }
+
+  button {
+    font-size: 0.9rem;
+    padding: 0.6rem;
+    min-width: 80px;
+  }
+}
